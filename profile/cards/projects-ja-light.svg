@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="82" viewBox="0 0 1280 82" role="img" aria-label="主要プロジェクト">
+<style>
+.sao{font-family:SAO,"Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif}
+.win-sheen{animation:winSheen 10s ease-in-out infinite}
+@keyframes winSheen{0%,60%{transform:translateX(-120px) skewX(-18deg);opacity:0}70%{opacity:1}92%{transform:translateX(1640px) skewX(-18deg);opacity:1}98%,100%{transform:translateX(1640px) skewX(-18deg);opacity:0}}
+.glide{animation:glide 2.2s ease-in-out infinite}
+@keyframes glide{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+.breathe{animation:breathe 2.6s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.4}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="sheenG" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="amberG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#EBA600"/><stop offset="100%" stop-color="#C98900"/></linearGradient>
+<linearGradient id="hpG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8AD82E"/><stop offset="100%" stop-color="#56B824"/></linearGradient>
+<clipPath id="winClip"><rect x="8" y="8" width="1264" height="66" rx="2"/></clipPath>
+
+</defs>
+
+
+<g>
+  <circle cx="48" cy="41" r="27" fill="#FFFFFF" stroke="#EBA600" stroke-width="2"/>
+  <circle cx="48" cy="41" r="22" fill="url(#amberG)" stroke="#FFFFFF" stroke-width="1"/>
+  <svg x="38" y="31" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 3.5l6 6-11 11H3.5v-6l11-11z"/><path d="M12 6l6 6"/></svg>
+</g>
+<polygon points="82,32 97,41 82,50" fill="#EBA600"/>
+<rect x="116" y="8" width="1162" height="66" rx="3" fill="#E7EBF0" stroke="#C6CDD6" stroke-width="1.3"/>
+<rect x="122" y="14" width="1150" height="54" rx="2" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1"/>
+<rect x="138" y="31" width="4.5" height="20" rx="1" fill="#EBA600"/>
+<text x="156" y="49" class="sao" font-size="24" font-weight="700" fill="#2F3540" text-anchor="start" letter-spacing="1">主要プロジェクト</text>
+<text x="1252" y="48" class="sao" font-size="16" font-weight="600" fill="#7B8594" text-anchor="end" letter-spacing="1.1">クリックで各リポジトリへ移動</text>
+</svg>

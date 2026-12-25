@@ -1,0 +1,16 @@
+{
+  "name": "nakunaruzeno-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render"
+  },
+  "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
+    "jetbrains-mono": "^1.0.6",
+    "simple-icons": "^14.15.0",
+    "subset-font": "^2.5.0"
+  }
+}

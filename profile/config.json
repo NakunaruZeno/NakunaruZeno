@@ -1,0 +1,177 @@
+{
+  "username": "NakunaruZeno",
+  "displayName": "Truong Thanh Dat",
+  "handle": "NakunaruZeno",
+  "level": "LV.03",
+  "excludeLanguages": ["Jupyter Notebook"],
+  "en": {
+    "systemTag": "SOLVING EVERYDAY FRICTION",
+    "location": "HO CHI MINH CITY  ·  UTC+7",
+    "role": "Building small, quiet tools for simple everyday problems.",
+    "motto": "Less noise · less repetition · smoother daily flow — whenever something clunky gets in the way, I build a lightweight tool to make it effortless.",
+    "heroBadges": ["MINIMALIST", "LOCAL-FIRST", "UIT · OEP 2028"],
+    "quote": "Small tools, smoother days — less noise, less repetition, more room to breathe.",
+    "footerTag": "",
+    "sectionProfile": "PLAYER PROFILE",
+    "sectionProfileSub": "LESS NOISE · SMOOTHER DAYS",
+    "sectionStack": "EQUIPPED SKILLS",
+    "sectionStackSub": "TOOLS I BUILD WITH",
+    "sectionTelemetry": "SYSTEM TELEMETRY",
+    "sectionLanguages": "LANGUAGE SPECTRUM",
+    "sectionTimeline": "ACTIVITY TIMELINE",
+    "sectionTimelineSub": "12-MONTH CONTRIBUTION PULSE",
+    "sectionProjects": "SELECTED PROJECTS",
+    "sectionProjectsSub": "CLICK ANY CARD TO OPEN REPOSITORY",
+    "openLabel": "INSPECT",
+    "profileFields": [
+      {
+        "label": "EDUCATION",
+        "value": "University of Information Technology (UIT), VNU-HCM",
+        "meta": "Information Technology · OEP (Office of Excellent Programs) · 3rd Year (Graduating Oct 2028)"
+      },
+      {
+        "label": "PHILOSOPHY",
+        "value": "Fixing small everyday annoyances with clean, quiet software",
+        "meta": "Whenever something repetitive or clunky slows down daily life, I build a lightweight tool to make it effortless"
+      },
+      {
+        "label": "DIRECTION",
+        "value": "Full-stack engineering & calm, human-centered UI/UX",
+        "meta": "Combining solid frontend/backend foundations with clean craft — from spatial AR apps to tiny Rust utilities"
+      },
+      {
+        "label": "LANGUAGES",
+        "value": "Vietnamese (Native)  ·  English (Business)  ·  Japanese (N4–N3)",
+        "meta": "Completed Minna no Nihongo Lesson 50 · Practicing daily"
+      }
+    ],
+    "stackGroups": [
+      { "title": "LANGUAGES", "items": ["JavaScript", "Rust", "C++", "HTML5", "CSS", "Assembly"] },
+      { "title": "FRAMEWORKS & XR", "items": ["React", "React Native"] },
+      { "title": "DATA & CLOUD", "items": ["PostgreSQL", "SQL Server", "Prisma", "Docker", "AWS S3"] },
+      { "title": "AI & WORKFLOW", "items": ["Claude", "AntiGravity", "Git", "Trello"] }
+    ]
+  },
+  "ja": {
+    "systemTag": "日常の小さな不便をなくす",
+    "location": "ホーチミン市  ·  UTC+7",
+    "role": "日々のちょっとした不便を、静かで心地よいツールで解決する。",
+    "motto": "ノイズを減らし、繰り返しをなくし、毎日を少しだけ快適に。面倒な作業を軽快なコードでシンプルにします。",
+    "heroBadges": ["MINIMALIST", "LOCAL-FIRST", "UIT · OEP 2028"],
+    "quote": "小さなツールで、もっと心地よい毎日へ。ノイズを減らし、自然な流れをつくる。",
+    "footerTag": "",
+    "sectionProfile": "プロフィール",
+    "sectionProfileSub": "LESS NOISE · SMOOTHER DAYS",
+    "sectionStack": "技術スタック",
+    "sectionStackSub": "TOOLS I BUILD WITH",
+    "sectionTelemetry": "アクティビティ指標",
+    "sectionLanguages": "使用言語バランス",
+    "sectionTimeline": "年間コントリビューション",
+    "sectionTimelineSub": "12-MONTH CONTRIBUTION PULSE",
+    "sectionProjects": "主要プロジェクト",
+    "sectionProjectsSub": "クリックで各リポジトリへ移動",
+    "openLabel": "詳細を見る",
+    "profileFields": [
+      {
+        "label": "学歴",
+        "value": "ベトナム国家大学ホーチミン市校 情報技術大学 (UIT)",
+        "meta": "情報技術学科・特別プログラム (OEP) 在学 · 3年生 / 2028年10月卒業予定"
+      },
+      {
+        "label": "ものづくり",
+        "value": "日常の小さな不便を、軽快で静かなツールで心地よく解決する",
+        "meta": "日々の面倒な繰り返し作業を見つけては、使いやすくシンプルなツールに落とし込んで共有しています"
+      },
+      {
+        "label": "目標",
+        "value": "確かなフルスタック開発力と心地よいUI/UXで、暮らしを支える開発を",
+        "meta": "AR空間アプリから超軽量Rustツールまで、ユーザー視点で一貫して設計・実装"
+      },
+      {
+        "label": "語学力",
+        "value": "ベトナム語 (母国語)  ·  英語 (ビジネス)  ·  日本語 (N4・N3レベル)",
+        "meta": "『みんなの日本語』第50課修了 · 継続学習中"
+      }
+    ],
+    "stackGroups": [
+      { "title": "言語", "items": ["JavaScript", "Rust", "C++", "HTML5", "CSS", "Assembly"] },
+      { "title": "フレームワーク / XR", "items": ["React", "React Native"] },
+      { "title": "DB / インフラ", "items": ["PostgreSQL", "SQL Server", "Prisma", "Docker", "AWS S3"] },
+      { "title": "AI / 開発管理", "items": ["Claude", "AntiGravity", "Git", "Trello"] }
+    ]
+  },
+  "projects": [
+    {
+      "repo": "Yui.AI",
+      "name": "Yui.AI",
+      "url": "https://github.com/NakunaruZeno/Yui.AI",
+      "language": "JavaScript",
+      "tags": ["Manifest V3", "Multi-AI", "SAO UI"],
+      "description": {
+        "en": "SAO-inspired Multi-AI workspace managing ChatGPT, Claude & Gemini side-by-side with screen capture & broadcast submit.",
+        "ja": "ChatGPT・Claude・Geminiを並列操作できるSAO風ミニマル拡張機能。高DPI画面キャプチャと一括送信機能を搭載。"
+      }
+    },
+    {
+      "repo": "win-bt-audio-receiver",
+      "name": "AetherSora",
+      "url": "https://github.com/NakunaruZeno/win-bt-audio-receiver",
+      "language": "Rust",
+      "tags": ["Pure Rust", "A2DP Sink", "438 KB"],
+      "description": {
+        "en": "Ultra-lightweight (~438 KB) Windows System Tray audio receiver in pure Rust supporting 5 GHz Wi-Fi lossless PCM & Bluetooth A2DP.",
+        "ja": "純粋Rust製の超軽量（約438KB）Windowsトレイ音声受信アプリ。5GHz Wi-Fi lossless PCMとBluetooth A2DPに対応。"
+      }
+    },
+    {
+      "repo": "BabelLive",
+      "name": "BabelLive",
+      "url": "https://github.com/NakunaruZeno/BabelLive",
+      "language": "JavaScript",
+      "tags": ["Speech AI", "YouTube", "Realtime"],
+      "description": {
+        "en": "Real-time bilingual AI subtitling extension for YouTube streams & videos with live audio capture and translation.",
+        "ja": "YouTubeライブ・動画向けリアルタイム二言語AI字幕拡張機能。タブ音声取得から低遅延翻訳オーバーレイまで実装。"
+      }
+    },
+    {
+      "repo": "UIT-One-For-All",
+      "name": "UIT-One-For-All",
+      "url": "https://github.com/NakunaruZeno/UIT-One-For-All",
+      "language": "JavaScript",
+      "tags": ["Manifest V3", "Automation", "UIT"],
+      "description": {
+        "en": "All-in-one UIT student extension: CAPTCHA auto-login, live grade alerts, Excel scheduler & fast registration.",
+        "ja": "UIT学生向けオールインワン拡張機能。CAPTCHA自動ログイン、成績リアルタイム通知、Excel時間割、履修登録支援を搭載。"
+      }
+    },
+    {
+      "repo": "forge-and-furnish",
+      "name": "Forge & Furnish",
+      "url": "https://github.com/NakunaruZeno/forge-and-furnish",
+      "language": "JavaScript",
+      "tags": ["AR / XR", "GenAI 3D", "Prisma"],
+      "description": {
+        "en": "Mobile AR spatial e-commerce app combining 1:1 plane placement with prompt-driven Generative AI 3D (.glb) models.",
+        "ja": "生成AIとAR空間配置を融合したインテリアアプリ。1:1スケール配置に加え、プロンプトから独自3D(.glb)モデルを即時生成。"
+      }
+    },
+    {
+      "repo": "zenith-userscripts",
+      "name": "zenith-userscripts",
+      "url": "https://github.com/NakunaruZeno/zenith-userscripts",
+      "language": "JavaScript",
+      "tags": ["Userscripts", "Zero-Track", "DOM"],
+      "description": {
+        "en": "Cohesive suite of native-feeling, distraction-free and privacy-first userscripts crafted for smoother daily browsing.",
+        "ja": "トラッキングゼロ・集中を妨げないネイティブ品質のユーザースクリプト集。毎日のブラウジングをより快適に。"
+      }
+    }
+  ],
+  "links": {
+    "github": "https://github.com/NakunaruZeno",
+    "linkedin": "https://www.linkedin.com/in/%C4%91%E1%BA%A1t-tr%C6%B0%C6%A1ng-076166416",
+    "email": "truongthanhdat1337@gmail.com",
+    "facebook": "https://www.facebook.com/truong.at.928295/"
+  }
+}
