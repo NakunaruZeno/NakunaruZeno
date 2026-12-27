@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-en-dark.svg?v=9edb8cb8"><img src="profile/cards/streak-en-light.svg?v=63617c9b" width="100%" alt="ACTIVITY TIMELINE: 181 contributions, longest streak 8 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-en-dark.svg?v=8ae1beeb"><img src="profile/cards/streak-en-light.svg?v=ac574b16" width="100%" alt="ACTIVITY TIMELINE: 181 contributions, longest streak 8 days"></picture>
 </p>
 
 <p align="center">
