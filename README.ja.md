@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ja-dark.svg?v=9b0c2545"><img src="profile/cards/streak-ja-light.svg?v=98224cb7" width="100%" alt="年間コントリビューション: 184 contributions, longest streak 8 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ja-dark.svg?v=be61884b"><img src="profile/cards/streak-ja-light.svg?v=b0ff891e" width="100%" alt="年間コントリビューション: 184 contributions, longest streak 8 days"></picture>
 </p>
 
 <p align="center">
